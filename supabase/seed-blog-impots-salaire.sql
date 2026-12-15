@@ -90,17 +90,18 @@ values
 <tbody>
 <tr><td>Tout résident israélien</td><td>2,25</td><td>544,50 ₪</td></tr>
 <tr><td>Femme (0,5 point supplémentaire)</td><td>2,75</td><td>665,50 ₪</td></tr>
-<tr><td>Olé hadash — 18 premiers mois</td><td>+3</td><td>+726 ₪</td></tr>
-<tr><td>Olé hadash — 12 mois suivants</td><td>+2</td><td>+484 ₪</td></tr>
-<tr><td>Olé hadash — 12 mois suivants</td><td>+1</td><td>+242 ₪</td></tr>
+<tr><td>Olé hadash — mois 1 à 12</td><td>+1</td><td>+242 ₪</td></tr>
+<tr><td>Olé hadash — mois 13 à 30</td><td>+3</td><td>+726 ₪</td></tr>
+<tr><td>Olé hadash — mois 31 à 42</td><td>+2</td><td>+484 ₪</td></tr>
+<tr><td>Olé hadash — mois 43 à 54</td><td>+1</td><td>+242 ₪</td></tr>
 </tbody>
 </table>
 </div>
 
 <p>D'autres situations ouvrent droit à des points : enfants à charge (davantage en bas âge, pour <em>chacun</em> des deux parents), parent isolé, soldat démobilisé, nouveau diplômé, personne en situation de handicap, résidents de certaines localités. Les règles relatives aux enfants ont évolué récemment : vérifiez votre cas précis sur le portail officiel des droits (lien plus bas).</p>
 
-<h2>5. Le bonus des olim : 42 mois d'avantage</h2>
-<p>C'est l'un des avantages les plus concrets de l'alyah, et il est <strong>cumulatif</strong> avec les 2,25 points de résident. Le décompte court sur <strong>42 mois</strong> (3 ans et demi) à partir de la délivrance de votre Téoudat Olé — et non de votre première embauche.</p>
+<h2>5. Le bonus des olim : 54 mois d'avantage</h2>
+<p>C'est l'un des avantages les plus concrets de l'alyah, et il est <strong>cumulatif</strong> avec les 2,25 points de résident. Pour une alyah depuis 2022, le décompte court sur <strong>54 mois</strong> (4 ans et demi), à raison de +1 point la première année, +3 points du 13e au 30e mois, +2 points du 31e au 42e mois, puis +1 point jusqu'au 54e mois, à partir de la délivrance de votre Téoudat Olé — et non de votre première embauche.</p>
 <p>Deux précisions qui comptent :</p>
 <ul>
 <li>Le compteur <strong>tourne même si vous ne travaillez pas</strong>. Un olé qui passe un an à l'oulpan avant de chercher un emploi consomme ses meilleurs mois d'avantage.</li>
@@ -124,7 +125,7 @@ values
 <tr>
 <th></th>
 <th>Résident installé</th>
-<th>Olé (18 premiers mois)</th>
+<th>Olé (mois 13 à 30)</th>
 </tr>
 </thead>
 <tbody>
@@ -157,6 +158,8 @@ values
 <li><a href="https://www.btl.gov.il/Insurance/Health_Insurance/Pages/%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%20%D7%93%D7%9E%D7%99%20%D7%91%D7%99%D7%98%D7%95%D7%97%20%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA.aspx" target="_blank" rel="noopener noreferrer">Bituah Leumi — taux de la cotisation santé</a></li>
 <li><a href="https://www.btl.gov.il/Insurance/HozrimBituah/Hozrim/_%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%91%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%93%D7%9E%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%95%D7%93%D7%9E%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%9C%D7%A9%D7%A0%D7%AA_2026.pdf" target="_blank" rel="noopener noreferrer">Bituah Leumi — circulaire des taux 2026 (PDF)</a></li>
 </ul>
+
+<p><em>Une commission a proposé le 8 décembre 2026 de supprimer le demi-point des femmes et les points pour les enfants de 13 à 18 ans ; rien n'est voté à ce jour.</em></p>
 
 <p><em>Article à jour des barèmes 2026. Les montants sont révisés chaque année : vérifiez toujours l'information à la source avant une décision. Ce guide a une vocation informative et ne remplace pas l'avis d'un expert-comptable ou d'un conseiller fiscal.</em></p>$md$,
   'published', true,
